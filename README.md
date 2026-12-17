@@ -6,17 +6,19 @@
 
 ---
 
-## 🚀 About Me
+## ❖ About Me
 
-- 🎓 **B.Tech Computer Science & AI** student passionate about software development and problem solving.
-- 💻 Focused on **Full-Stack Web Development** with **React, JavaScript, HTML/CSS, and Python**.
-- 🧠 **203+ LeetCode problems solved** — actively practicing Data Structures & Algorithms.
-- 🌱 Currently learning the **MERN Stack** (Node.js, Express.js, MongoDB) and backend system design.
-- 🎯 Goal: Become a strong **Full-Stack Software Engineer** and build impactful, production-ready projects.
+I'm a **Full-Stack Developer** and second-year **B.Tech Computer Science & Artificial Intelligence** student. I enjoy building real-world web applications, solving challenging problems, and exploring new technologies.
+
+- Building full-stack projects with **React, Node.js & PostgreSQL**
+- Learning **Next.js, Backend Development & Cybersecurity**
+- Solved **400+ coding problems** on LeetCode & Codeforces
+- Exploring **Ethical Hacking, Linux & Web Security**
+- Looking for **Software Development / Cybersecurity Internship** opportunities
 
 ---
 
-## 🛠️ Tech Stack
+## ❖ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,python,flask,nodejs,express,mongodb,git,github,vscode,npm" alt="Tech Stack" />
@@ -24,7 +26,7 @@
 
 ---
 
-## 💻 Featured Projects
+## ❖ Featured Projects
 
 <table>
   <tr>
@@ -103,7 +105,7 @@
 
 <p align="center">
   <a href="https://github.com/KrishSingla575" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="35" alt="GitHub"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/krish-singla575/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" height="35" alt="LeetCode"/>&nbsp;&nbsp;&nbsp;
   <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email"/></a>&nbsp;&nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=KrishSingla575&label=Profile%20Views&color=0e75b6&style=for-the-badge" height="35" alt="Profile Views"/>
