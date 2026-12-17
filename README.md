@@ -1,124 +1,117 @@
-# 👋 Hi, I'm Krish Singla
-
+<!-- Header Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=B.Tech+CSE+%26+AI+Student;Full+Stack+Developer;React+%7C+JavaScript+%7C+Python;DSA+%7C+Problem+Solving;Building+Projects+%26+Learning+Every+Day" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=210&section=header&text=Krish%20Singla&fontSize=58&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%26%20AI%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Problem%20Solver&descAlignY=60&descSize=16&descColor=c9d1d9" width="100%" alt="Krish Singla Header Banner" />
 </p>
 
+<!-- Typing Animation -->
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Building+Full-Stack+Web+Apps+with+React+%26+Python;203%2B+LeetCode+Problems+Solved+%7C+DSA+Enthusiast;Exploring+MERN+Stack+%26+Backend+Architecture;Open+to+Software+Engineering+Internships" alt="Typing SVG" />
+</p>
+
+<!-- Top Badges -->
+<p align="center">
+  <a href="https://github.com/KrishSingla575">
+    <img src="https://komarev.com/ghpvc/?username=KrishSingla575&label=Profile%20Views&color=1f6feb&style=for-the-badge" alt="Profile Views" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME?tab=followers">
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat" alt="GitHub Followers" />
+  <a href="https://github.com/KrishSingla575?tab=followers">
+    <img src="https://img.shields.io/github/followers/KrishSingla575?label=Followers&style=for-the-badge&color=58a6ff&logo=github&logoColor=white" alt="GitHub Followers" />
   </a>
+  <img src="https://img.shields.io/badge/LeetCode-203%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 203+ Solved" />
 </p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-🎓 I'm a **B.Tech Computer Science & AI student** passionate about software development and technology.
+```python
+class KrishSingla:
+    def __init__(self):
+        self.education = "B.Tech in Computer Science & AI"
+        self.role = "Full-Stack Web Developer"
+        self.languages = ["Python", "JavaScript", "HTML", "CSS"]
+        self.frameworks = ["React", "Flask"]
+        self.learning = ["Node.js", "Express.js", "MongoDB", "System Design"]
+        self.dsa_solved = "203+ problems on LeetCode"
+        self.goal = "Build impactful products & land a SWE internship"
 
-💻 Currently focused on **Full-Stack Web Development** and building real-world applications.
-
-⚛️ I enjoy working with **React, JavaScript, HTML, CSS, and Python**.
-
-🧠 I actively practice **Data Structures & Algorithms** and solve problems on LeetCode.
-
-🔥 **203+ LeetCode problems solved**
-
-🌱 Currently improving my **MERN Stack, backend development, and system-building skills**.
-
-🎯 My goal is to become a strong **Full-Stack Software Engineer** and contribute to impactful projects.
+    def current_status(self):
+        return "Coding, solving DSA, and shipping projects every day 🚀"
+```
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python" />
+<p align="center">
+  <b>Core Languages & Frontend</b><br/>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,flask&perline=6" alt="Core Tech Stack" />
 </p>
 
-### ⚛️ Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,html,css,js" />
-</p>
-
-### 🧰 Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" />
+<p align="center">
+  <b>Currently Exploring & Tools</b><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vscode,npm&perline=7" alt="Learning & Tools" />
 </p>
 
 ---
 
 ## 💻 Featured Projects
 
-### 💳 WalletX
-
-A digital wallet and payment management web application built with React.
-
-**Tech Stack:** React • JavaScript • CSS
-
-🔗 [View Repository](https://github.com/YOUR_USERNAME/WalletX)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">💳 <a href="https://github.com/KrishSingla575/WalletX">WalletX</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      </p>
+      <p>A digital wallet and payment management web application built for clean transaction tracking and responsive UI.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🎬 <a href="https://github.com/KrishSingla575/CineVault">CineVault</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square" />
+      </p>
+      <p>A movie discovery application integrating external movie APIs to search, browse, and explore titles seamlessly.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🤖 <a href="https://github.com/KrishSingla575/AI-OSINT">AI-OSINT</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+        <img src="https://img.shields.io/badge/AI%2FML-FF6F00?style=flat-square" />
+      </p>
+      <p>An AI-powered OSINT analysis and monitoring system for extracting and analyzing online & social media data.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🎬 CineVault
-
-A movie discovery application that uses a movie API to search and explore movies.
-
-**Tech Stack:** HTML • CSS • JavaScript • API
-
-🔗 [View Repository](https://github.com/YOUR_USERNAME/CineVault)
-
----
-
-### 🤖 AI / OSINT Analysis System
-
-An AI-powered OSINT analysis and monitoring system designed for analyzing online information and social media data.
-
-**Tech Stack:** Python • Flask • AI/ML • APIs
-
-🔗 [View Repository](https://github.com/YOUR_USERNAME/AI-OSINT)
-
----
-
-## 🧠 Problem Solving
+## 🧠 DSA & Problem Solving
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-203%2B%20Problems-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-</p>
-
-### 📊 DSA Progress
-
-* ✅ Arrays
-* ✅ Strings
-* ✅ Stack
-* 🔄 Recursion
-* 🔄 Linked List
-* 🔄 Trees
-* 🔄 Dictionary / Hashing
-* 🚀 Continuously solving problems on LeetCode
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=tokyonight" height="180"/>
+  <img src="https://img.shields.io/badge/Arrays-Mastered-2ea44f?style=flat-square" />
+  <img src="https://img.shields.io/badge/Strings-Mastered-2ea44f?style=flat-square" />
+  <img src="https://img.shields.io/badge/Stack-Mastered-2ea44f?style=flat-square" />
+  <img src="https://img.shields.io/badge/Recursion-Practicing-1f6feb?style=flat-square" />
+  <img src="https://img.shields.io/badge/Linked%20Lists-Practicing-1f6feb?style=flat-square" />
+  <img src="https://img.shields.io/badge/Trees-Practicing-1f6feb?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hashing-Practicing-1f6feb?style=flat-square" />
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+## 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="github-metrics.svg" alt="Krish Singla's GitHub Metrics" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=KrishSingla575&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -126,66 +119,30 @@ An AI-powered OSINT analysis and monitoring system designed for analyzing online
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KrishSingla575/KrishSingla575/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KrishSingla575/KrishSingla575/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KrishSingla575/KrishSingla575/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
-
----
-
-## 📊 My GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="95%"/>
-</p>
-
----
-
-## 🎯 Current Goals
-
-* 🚀 Become a strong Full-Stack Developer
-* ⚛️ Master React and modern frontend development
-* 🟢 Learn Node.js, Express.js and MongoDB deeply
-* 🧠 Improve DSA and problem-solving skills
-* 💼 Get a software development internship
-* 🌐 Build and deploy production-ready applications
-* 🤝 Contribute to open-source projects
 
 ---
 
 ## 🤝 Connect With Me
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
-
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-</a>
-
+  <a href="https://github.com/KrishSingla575">
+    <img src="https://img.shields.io/badge/GitHub-KrishSingla575-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
----
-
-## 📫 Contact
-
-If you'd like to collaborate on a project, discuss technology, or connect with me:
-
-📧 **Email:** [YOUR_EMAIL@example.com](mailto:YOUR_EMAIL@example.com)
-💼 **LinkedIn:** https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME
-🐙 **GitHub:** https://github.com/YOUR_USERNAME
-
----
-
+<!-- Footer Banner -->
 <p align="center">
-  <b>⭐ If you find my projects useful, consider giving them a star!</b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=110&section=footer&text=Build.%20Learn.%20Solve.%20Repeat.&fontSize=20&fontColor=c9d1d9&fontAlignY=65" width="100%" alt="Footer Banner" />
 </p>
-
-<p align="center">
-  <i>“Build. Learn. Solve. Repeat.”</i>
-</p>
-
