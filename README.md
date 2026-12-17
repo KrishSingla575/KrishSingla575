@@ -82,10 +82,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <img src="github-metrics.svg" alt="Krish Singla's GitHub Metrics" width="95%" />
-</p>
-
 ---
 
 <p align="center">
