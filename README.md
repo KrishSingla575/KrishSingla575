@@ -6,7 +6,7 @@
 
 ---
 
-## ❖ About Me
+## 👤 About Me
 
 I'm a **Full-Stack Developer** and second-year **B.Tech Computer Science & Artificial Intelligence** student. I enjoy building real-world web applications, solving challenging problems, and exploring new technologies.
 
@@ -18,7 +18,7 @@ I'm a **Full-Stack Developer** and second-year **B.Tech Computer Science & Artif
 
 ---
 
-## ❖ Tech Stack
+## 🧰 Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,python,flask,nodejs,express,mongodb,git,github,vscode,npm" alt="Tech Stack" />
@@ -26,7 +26,7 @@ I'm a **Full-Stack Developer** and second-year **B.Tech Computer Science & Artif
 
 ---
 
-## ❖ Featured Projects
+## 📂 Featured Projects
 
 <table>
   <tr>
@@ -104,10 +104,9 @@ I'm a **Full-Stack Developer** and second-year **B.Tech Computer Science & Artif
 ## ❖ Socials
 
 <p align="center">
-  <a href="https://github.com/KrishSingla575" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="35" alt="GitHub"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://linkedin.com/in/krish-singla575/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" height="35" alt="LeetCode"/>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/KrishSingla575/"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" height="35" alt="LeetCode"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:krishbro575@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email"/></a>&nbsp;&nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=KrishSingla575&label=Profile%20Views&color=0e75b6&style=for-the-badge" height="35" alt="Profile Views"/>
 </p>
 
