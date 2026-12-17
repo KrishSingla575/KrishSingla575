@@ -57,13 +57,13 @@
       <p>A movie discovery web app integrating external movie APIs to search, browse, and explore titles.</p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">🤖 <a href="https://github.com/KrishSingla575/AI-OSINT">AI-OSINT</a></h3>
+      <h3 align="center">🔍 <a href="https://github.com/KrishSingla575/prinspect">PRInspect</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI%2FML-FF6F00?style=flat-square" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
-      <p>An AI-powered OSINT analysis and monitoring system for analyzing online &amp; social media data.</p>
+      <p>Automated GitHub Pull Request code review platform that inspects unified diffs and flags security, bug, and quality findings.</p>
     </td>
   </tr>
 </table>
