@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Krish Singla</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=B.Tech+CSE+%26+AI+Student;Full-Stack+Web+Developer;React+%7C+JavaScript+%7C+Python;203%2B+LeetCode+Problems+Solved;Building+Projects+%26+Learning+Every+Day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=B.Tech+CSE+%26+AI+Student;Full-Stack+Web+Developer;React+%7C+JavaScript+%7C+Python;203%2B+LeetCode+Problems+Solved;Building+Projects+%26+Learning+Every+Day" alt="Typing SVG" />
 </p>
 
 ---
@@ -57,20 +57,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## 🧠 DSA & Problem Solving
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Arrays-Mastered-2ea44f?style=flat-square" />
-  <img src="https://img.shields.io/badge/Strings-Mastered-2ea44f?style=flat-square" />
-  <img src="https://img.shields.io/badge/Stack-Mastered-2ea44f?style=flat-square" />
-  <img src="https://img.shields.io/badge/Recursion-Practicing-1f6feb?style=flat-square" />
-  <img src="https://img.shields.io/badge/Linked%20Lists-Practicing-1f6feb?style=flat-square" />
-  <img src="https://img.shields.io/badge/Trees-Practicing-1f6feb?style=flat-square" />
-  <img src="https://img.shields.io/badge/Hashing-Practicing-1f6feb?style=flat-square" />
-</p>
 
 ---
 
