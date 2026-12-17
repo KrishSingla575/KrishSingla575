@@ -68,9 +68,9 @@
       alt="GitHub Stats">
   </picture>&#8202;<picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.vercel.app?user=KrishSingla575&theme=dark&hide_border=true&cache_seconds=86400">
+      srcset="https://streak-stats.demolab.com?user=KrishSingla575&theme=dark&hide_border=true">
     <img width="48%"
-      src="https://streak-stats.vercel.app?user=KrishSingla575&theme=default&cache_seconds=86400"
+      src="https://streak-stats.demolab.com?user=KrishSingla575&theme=default"
       alt="GitHub Streak">
   </picture>
   <picture>
