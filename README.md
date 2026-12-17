@@ -4,16 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=B.Tech+CSE+%26+AI+Student;Full-Stack+Web+Developer;React+%7C+JavaScript+%7C+Python;203%2B+LeetCode+Problems+Solved;Building+Projects+%26+Learning+Every+Day" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/KrishSingla575">
-    <img src="https://komarev.com/ghpvc/?username=KrishSingla575&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/KrishSingla575?tab=followers">
-    <img src="https://img.shields.io/github/followers/KrishSingla575?label=Followers&style=for-the-badge&color=36BCF7&logo=github&logoColor=white" alt="GitHub Followers" />
-  </a>
-  <img src="https://img.shields.io/badge/LeetCode-203%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 203+ Solved" />
-</p>
-
 ---
 
 ## 🚀 About Me
@@ -123,18 +113,14 @@
 
 ---
 
-## 🤝 Connect With Me
+## ❖ Socials
 
 <p align="center">
-  <a href="https://github.com/KrishSingla575">
-    <img src="https://img.shields.io/badge/GitHub-KrishSingla575-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://github.com/KrishSingla575" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="35" alt="GitHub"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" height="35" alt="LeetCode"/>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email"/></a>&nbsp;&nbsp;&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=KrishSingla575&label=Profile%20Views&color=0e75b6&style=for-the-badge" height="35" alt="Profile Views"/>
 </p>
 
 <p align="center">
