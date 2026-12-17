@@ -6,7 +6,7 @@
 
 ---
 
-## 👤 About Me
+## ✨ About Me
 
 I'm a **Full-Stack Developer** and second-year **B.Tech Computer Science & Artificial Intelligence** student. I enjoy building real-world web applications, solving challenging problems, and exploring new technologies.
 
@@ -18,7 +18,7 @@ I'm a **Full-Stack Developer** and second-year **B.Tech Computer Science & Artif
 
 ---
 
-## 🧰 Tech Stack
+## ⚙️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,python,flask,nodejs,express,mongodb,git,github,vscode,npm" alt="Tech Stack" />
