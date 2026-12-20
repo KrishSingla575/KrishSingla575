@@ -73,9 +73,9 @@ I'm a **Full-Stack Developer** and second-year **B.Tech Computer Science & Artif
       alt="GitHub Stats">
   </picture>&#8202;<picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=KrishSingla575&theme=tokyonight&hide_border=true">
+      srcset="https://streak-stats.demolab.com?user=KrishSingla575&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata">
     <img width="48%"
-      src="https://streak-stats.demolab.com?user=KrishSingla575&theme=default"
+      src="https://streak-stats.demolab.com?user=KrishSingla575&theme=default&timezone=Asia%2FKolkata"
       alt="GitHub Streak">
   </picture>
   <picture>
